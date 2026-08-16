@@ -1,0 +1,10 @@
+{
+  "endpoint": "/api/user",
+  "method": "GET",
+  "status": 200,
+  "fields": [
+    {"name": "id", "type": "number", "required": true},
+    {"name": "name", "type": "string", "required": true},
+    {"name": "active", "type": "bool", "required": false}
+  ]
+}
